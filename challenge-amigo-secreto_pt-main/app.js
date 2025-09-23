@@ -21,4 +21,12 @@ function adicionarAmigo() {
 
     console.log("Lista de amigos:", amigos);
 }
-
+function atualizarLista() {
+    let lista = document.querySelector("Lista de amigos").value.trim();
+    lista.innerHtml = "";
+     amigos.forEach(function(nome) {
+        let item = document.createElement("li");
+        item.textContent = nome;
+        lista.appendChild(item)
+    });
+}
